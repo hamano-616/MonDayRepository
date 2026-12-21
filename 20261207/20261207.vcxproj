@@ -139,10 +139,11 @@
     </Manifest>
   </ItemDefinitionGroup>
   <ItemGroup>
+    <ClCompile Include="BlackJack.cpp" />
     <ClCompile Include="Card.cpp" />
     <ClCompile Include="ChipManager.cpp" />
     <ClCompile Include="Deck.cpp" />
-    <ClCompile Include="Delaer.cpp" />
+    <ClCompile Include="Dealer.cpp" />
     <ClCompile Include="Game.cpp" />
     <ClCompile Include="Main.cpp" />
     <ClCompile Include="Player.cpp" />
@@ -150,11 +151,12 @@
     <ClCompile Include="Sample2.cpp" />
   </ItemGroup>
   <ItemGroup>
+    <ClInclude Include="BlackJack.h" />
     <ClInclude Include="Card.h" />
     <ClInclude Include="ChipManager.h" />
     <ClInclude Include="Config.h" />
     <ClInclude Include="Deck.h" />
-    <ClInclude Include="Delaer.h" />
+    <ClInclude Include="Dealer.h" />
     <ClInclude Include="Game.h" />
     <ClInclude Include="Player.h" />
     <ClInclude Include="Sample.h" />
